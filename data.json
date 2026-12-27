@@ -1078,6 +1078,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Terminal 5's 50-million-passenger build remains on schedule: Singapore's October 2026 Public Sector Outcomes Review confirmed substructure works are on track, major tunnel contracts are underway, and CAG unveiled a four-minute T5–T2 underground APM to preserve sub-60-minute transfers. Parallel sovereign backing—including CAAS's S$4 billion AI air-navigation upgrade and +40% air-traffic-controller expansion—reduces airside disruption risk, though superstructure tender pricing remains to be locked in.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261205-t5-t2-underground-apm",
+        "sig-20261030-spor-2026-connectivity",
+        "sig-20260601-t5-substructure-tunnels",
+        "sig-20260715-caas-4b-ans-upgrade"
+      ],
+      "flip_conditions": [
+        "Terminal 5 superstructure bids come in materially above budget or require scope descoping, pushing target opening beyond the mid-2030s.",
+        "Changi East tunnel or runway tie-in works force prolonged taxiway or gate closures that degrade T1–T4 peak-hour on-time performance."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1090,6 +1103,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Changi is defending its 70-million-passenger baseline—reclaiming World's Best Airport for a 14th time while SIA reclaimed World's Best Airline—yet Q3 2026 traffic slowed to 0.4 percent YoY growth (17.4M) just as Hong Kong International Airport opened its revamped Terminal 2 under a Three-Runway System and rose to #4 globally. Competition is tightening at the margin, particularly as baggage-delivery delays (up to 45 minutes) and higher O&D fees test Changi's service premium.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261019-changi-q3-traffic",
+        "sig-20260527-hkia-t2-opens",
+        "sig-20260918-sia-worlds-best-airline",
+        "sig-20260325-changi-skytrax-14th-best"
+      ],
+      "flip_conditions": [
+        "Changi's quarterly transit passenger growth turns negative in 2027 while Hong Kong International Airport's Three-Runway System captures double-digit Asia-Pacific transfer gains.",
+        "SIA and Scoot expand long-haul transfer frequencies enough to lift Changi's annual traffic growth back above 4 percent in 2027."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1102,6 +1128,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Exempting transit passengers and deferring the cargo SAF levy by 12 months to October 2027 protects Changi's core hub and 2.08M-tonne freight flows, while SAFCo's centralised procurement with a 40% lifecycle emissions threshold positions Singapore as a regional SAF trading hub. However, stacking the S$1–S$41.60 SAF levy atop baseline departure fees rising to S$70.20 in April 2027—while SIA faces an 86.7% jet-fuel surge—raises price sensitivity for regional O&D leisure flyers.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261201-safco-first-tender",
+        "sig-20261015-singapore-departure-fees-2027",
+        "sig-20261001-caas-saf-levy",
+        "sig-20260903-caas-cargo-saf-deferred"
+      ],
+      "flip_conditions": [
+        "SAFCo's first tender clears smoothly for June 2027 delivery and neighbouring Asian hubs adopt similar SAF mandates, neutralizing O&D fee leakage.",
+        "Regional point-to-point passenger demand out of Changi contracts measurably after April 2027's S$70.20 fee step-up and SAF levy take effect."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1114,92 +1153,129 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Changi's operational automation is scaling fast—with live UISEE autonomous baggage tractors and self-driving wheelchairs across T2 and T3—but the December 2026 cloud breach exposing 1.7 million passengers' personal and passport data revealed material cyber-governance exposure in its digital ecosystem. Combined with peak-season widebody technical turnbacks like SQ406's December A380 return, maintaining passenger trust now depends on hardening cloud segmentation before biometric and T5 systems scale further.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261210-changi-cyberattack",
+        "sig-20261224-sia-a380-turnback",
+        "sig-20260815-changi-autonomous-wheelchairs",
+        "sig-20260120-autonomous-tractors"
+      ],
+      "flip_conditions": [
+        "Post-incident regulatory audits confirm zero spillover into ICA biometric or airside operational networks and CAG completes third-party cloud hardening without further breaches in 2027.",
+        "A second cyber incident or software outage disrupts automated biometric gates or autonomous airside vehicles during peak travel waves."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Changi per year",
-      "value": 68.3,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Changi per year",
+      "value": 1.81,
       "status": "actual",
-      "unit": "million",
-      "node_id": "sin",
-      "as_of": "2019-12-31",
-      "source": "https://britcham.org.sg/news/changi-airport-handled-about-70-million-passengers-2025-all-time-high",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2010-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Changi per year",
-      "value": 11.8,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Changi per year",
+      "value": 1.87,
       "status": "actual",
-      "unit": "million",
-      "node_id": "sin",
-      "as_of": "2020-12-31",
-      "source": "https://www.changiairport.com/en/corporate/about-us/air-traffic-statistics.html",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2011-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Changi per year",
-      "value": 3.05,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Changi per year",
+      "value": 1.83,
       "status": "actual",
-      "unit": "million",
-      "node_id": "sin",
-      "as_of": "2021-12-31",
-      "source": "https://www.changiairport.com/en/corporate/about-us/air-traffic-statistics.html",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2012-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Changi per year",
-      "value": 32.2,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Changi per year",
+      "value": 1.84,
       "status": "actual",
-      "unit": "million",
-      "node_id": "sin",
-      "as_of": "2022-12-31",
-      "source": "https://www.changiairport.com/en/corporate/about-us/air-traffic-statistics.html",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2013-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Changi per year",
-      "value": 58.9,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Changi per year",
+      "value": 1.84,
       "status": "actual",
-      "unit": "million",
-      "node_id": "sin",
-      "as_of": "2023-12-31",
-      "source": "https://www.changiairport.com/en/corporate/about-us/air-traffic-statistics.html",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2014-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Changi per year",
-      "value": 67.7,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Changi per year",
+      "value": 1.85,
       "status": "actual",
-      "unit": "million",
-      "node_id": "sin",
-      "as_of": "2024-12-31",
-      "source": "https://britcham.org.sg/news/changi-airport-handled-about-70-million-passengers-2025-all-time-high",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2015-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Changi per year",
-      "value": 69.98,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Changi per year",
+      "value": 1.97,
       "status": "actual",
-      "unit": "million",
-      "node_id": "sin",
-      "as_of": "2025-12-31",
-      "source": "https://www.spor.gov.sg/global-connectivity/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2016-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Changi per year",
+      "value": 2.13,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2017-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Changi per year",
+      "value": 2.15,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2018-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
       "visibility": "public"
     },
     {
@@ -1284,6 +1360,114 @@
       "node_id": "off-cargo",
       "as_of": "2025-12-31",
       "source": "https://www.spor.gov.sg/global-connectivity/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Changi per year",
+      "value": 263593,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2010-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Changi per year",
+      "value": 301711,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2011-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Changi per year",
+      "value": 324722,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2012-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Changi per year",
+      "value": 343765,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2013-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Changi per year",
+      "value": 341386,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2014-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Changi per year",
+      "value": 346335,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2015-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Changi per year",
+      "value": 360490,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2016-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Changi per year",
+      "value": 373201,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2017-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Changi per year",
+      "value": 386042,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2018-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
       "visibility": "public"
     },
     {
@@ -1392,6 +1576,198 @@
       "node_id": "ctx-saf-mandate",
       "as_of": "2026-10-01",
       "source": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 42,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2010-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 46.5,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2011-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 51.2,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2012-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 53.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2013-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 54.1,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2014-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 55.4,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2015-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 58.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2016-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 62.2,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2017-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 65.6,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2018-12-31",
+      "source": "https://data.gov.sg/datasets/d_ed5a20574d59d59a3131ed3a3b19a4cb/view",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 68.3,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2019-12-31",
+      "source": "https://britcham.org.sg/news/changi-airport-handled-about-70-million-passengers-2025-all-time-high",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 11.8,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2020-12-31",
+      "source": "https://www.changiairport.com/en/corporate/about-us/air-traffic-statistics.html",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 3.05,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2021-12-31",
+      "source": "https://www.changiairport.com/en/corporate/about-us/air-traffic-statistics.html",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 32.2,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2022-12-31",
+      "source": "https://www.changiairport.com/en/corporate/about-us/air-traffic-statistics.html",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 58.9,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2023-12-31",
+      "source": "https://www.changiairport.com/en/corporate/about-us/air-traffic-statistics.html",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 67.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2024-12-31",
+      "source": "https://britcham.org.sg/news/changi-airport-handled-about-70-million-passengers-2025-all-time-high",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Changi per year",
+      "value": 69.98,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "sin",
+      "as_of": "2025-12-31",
+      "source": "https://www.spor.gov.sg/global-connectivity/",
       "visibility": "public"
     }
   ],
@@ -3109,7 +3485,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-25T23:30:20.243Z",
+  "built_at": "2026-12-26T13:15:53.037Z",
   "implications": [
     {
       "id": "imp-atco-talent-race",
@@ -3185,6 +3561,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Extending Singapore's beverage container return scheme into airside transit areas reinforces Changi's green-airport positioning.",
+      "belief_delta": "Before this signal, airside sustainability focused mostly on energy and jet fuel; now extending Singapore's beverage container return scheme into transit zones brings circularity directly into the passenger journey.",
       "changes": [],
       "time_horizon": "1-3y",
       "confidence": "medium",
@@ -3249,6 +3626,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Exposing 1.7 million passengers' passport details tests trust in Changi's digital ecosystem and increases pressure for hardened cloud governance.",
+      "belief_delta": "Before this signal, Changi's biometric and digital-first model was viewed primarily as a throughput advantage; now a cloud breach exposing 1.7 million passengers' passport details elevates cyber governance to a top-tier trust risk.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3265,6 +3643,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Stacking higher PSSF/ADL airport fees with the SAF levy raises price sensitivity for regional point-to-point leisure travellers compared with lower-fee neighbouring hubs.",
+      "belief_delta": "Before this signal, Changi's phased departure-fee increases were assessed separately from climate charges; now stacking S$70.20 baseline fees atop the new SAF levy sharpens price sensitivity for regional O&D leisure travellers.",
       "changes": [],
       "time_horizon": "1-3y",
       "confidence": "high",
@@ -3297,6 +3676,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Targeted customs profiling catches contraband at scale without slowing down automated biometric clearance for compliant travellers.",
+      "belief_delta": "Before this signal, tighter contraband enforcement risked slowing Changi's fast biometric clearance; now ICA's targeted 5,272-vaporiser seizure at T4 shows risk-based profiling can scale without degrading flow for compliant flyers.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "medium",
@@ -3345,6 +3725,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Holding 17.4M quarterly passengers confirms Changi's 70M+ baseline, but 0.4% YoY growth signals maturing post-recovery demand.",
+      "belief_delta": "Before this signal, Changi's post-pandemic rebound was still generating rapid double-digit gains; now 0.4 percent YoY growth in Q3 2026 signals a mature 70M+ baseline where yield and transfer share matter more than raw volume.",
       "changes": [],
       "time_horizon": "1-3y",
       "confidence": "high",
@@ -3377,6 +3758,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Centralised SAFCo procurement with a 40% lifecycle emissions threshold de-risks Singapore's 1% SAF rollout and builds a regional SAF hub.",
+      "belief_delta": "Before this signal, Singapore's 1 percent SAF mandate faced execution uncertainty over sourcing and quality; now SAFCo's 40 percent lifecycle emissions threshold and first tender put centralised regional procurement into motion.",
       "changes": [],
       "time_horizon": "1-3y",
       "confidence": "high",
@@ -3408,6 +3790,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Wider visual manoeuvring corridors improve Seletar's reliability for business aviation and regional turboprops, keeping general aviation off Changi's primary runways.",
+      "belief_delta": "Before this signal, tight military-adjacent airspace limited Seletar's ability to absorb general aviation; now new TC-1 and TC-2 corridors with Honeywell FMS procedures help keep business aviation off Changi's primary runways.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3440,6 +3823,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A 30.2% surge in SIA cargo revenue underscores strong semiconductor and electronics airfreight flows anchoring Changi's multimodal logistics hub.",
+      "belief_delta": "Before this signal, airfreight growth at Changi looked likely to plateau after 2025's 2.08M-tonne mark; now a 30.2 percent jump in SIA cargo revenue shows semiconductor and electronics flows remain a strong growth pillar.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3456,6 +3840,7 @@
       ],
       "direction": "threat",
       "impact_summary": "An 86.7% jump in jet fuel costs squeezes anchor-carrier operating margins just as Changi's phased airport fee hikes and SAF levy take effect.",
+      "belief_delta": "Before this signal, SIA's record passenger demand seemed to absorb rising airport charges easily; now an 86.7 percent jet-fuel spike compresses anchor-carrier margins right as Changi's phased fee hikes and SAF levy begin.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3488,6 +3873,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Peak-season widebody technical turnbacks highlight the operational fragility of high-density hub schedules.",
+      "belief_delta": "Before this signal, Changi's year-end peak schedule appeared insulated by SIA's operational record; now a high-profile Christmas Eve A380 turnback underscores how thin widebody buffers are during peak holiday waves.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "medium",
@@ -3536,6 +3922,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "State-level confirmation of on-track T5 substructure and parallel Tuas Port progress reinforces integrated air-sea transshipment competitiveness.",
+      "belief_delta": "Before this signal, mega-project inflation raised questions over Terminal 5's timeline; now Singapore's 2026 Public Sector Outcomes Review confirms substructure works remain on schedule alongside Tuas Port.",
       "changes": [],
       "time_horizon": "3-5y",
       "confidence": "high",
@@ -3552,6 +3939,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A four-minute underground APM link preserves Changi's sub-60-minute minimum connection time across T1–T5, preventing hub fragmentation when SIA and Scoot move to T5.",
+      "belief_delta": "Before this signal, moving SIA and Scoot into Terminal 5 risked fragmenting Changi's single-hub transfer times; now a four-minute underground APM link to Terminal 2 preserves sub-60-minute minimum connection times.",
       "changes": [],
       "time_horizon": "5y+",
       "confidence": "high",
@@ -3565,7 +3953,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:singapore-changi",
-    "checked_at": "2026-12-25T23:30:20.189Z",
+    "checked_at": "2026-12-26T13:15:52.942Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -3648,12 +4036,6 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "passengers",
-        "message": "Measure 'Travellers' (passengers) is stale (> 14 days since 2025-12-31)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
         "entity_id": "cargo",
         "message": "Measure 'Cargo' (cargo) is stale (> 14 days since 2025-12-31)."
       },
@@ -3674,6 +4056,12 @@
         "severity": "medium",
         "entity_id": "saf_target",
         "message": "Measure 'SAF uplift target' (saf_target) is stale (> 14 days since 2026-10-01)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "passengers",
+        "message": "Measure 'Travellers' (passengers) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -3725,6 +4113,38 @@
             "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
             "title": "New Collaborative Robot APAS assistant from BOSCH"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Researchers are developing new prosthetic skins and limbs that restore not just movement, but touch as well.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-291"
+        },
+        {
+          "year": 2021,
+          "statement": "Touch-Sensitive Materials",
+          "verdict": "persisted",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-225"
+        },
+        {
+          "year": 2022,
+          "statement": "China’s Southeast University developed a material that can respond to pressure or stretching, through liquid metal circuits and liquid crystal elastomers.",
+          "verdict": "faded",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-259"
         }
       ]
     },
@@ -4653,6 +5073,18 @@
             "title": "The Future Is Now"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Healing System Technology: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Self-Healing System Technology",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-020"
+        }
       ]
     },
     "tech:containerized-solar-mini-grid-systems-f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a": {
@@ -4697,6 +5129,28 @@
             "url": "http://www.pv-magazine.com/2017/10/26/redavia-completes-solar-minigrids-in-tanzania/",
             "title": "Redavia completes solar minigrids in Tanzania"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2012,
+          "statement": "Village-scale DC grids provide power for lighting and cell phones.",
+          "verdict": null,
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2012-001"
+        },
+        {
+          "year": 2012,
+          "statement": "Solar microgrids expand to another 40 Indian villages in 2012 (Mera Gao).",
+          "verdict": "hit",
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2012-001"
         }
       ]
     },
@@ -4849,6 +5303,48 @@
             "url": "https://www.paymentsjournal.com/pointpredictive-launches-synthetic-id-alert-stop-growing-fraud-concern-lenders/",
             "title": "PointPredictive launches Synthetic ID Alert to stop growing fraud concern for lenders"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "JPMorgan Chase spent $100 million to develop anti-fraud systems for consumer payments, which has paid off—its AI systems reduced fraud by 14% from 2017 to 2021.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-313"
+        },
+        {
+          "year": 2024,
+          "statement": "Financial institutions are increasingly utilizing AI to detect and reduce fraud.",
+          "verdict": null,
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-091"
+        },
+        {
+          "year": 2025,
+          "statement": "The battle against financial fraud has entered a new era, with AI emerging as both protector and threat.",
+          "verdict": null,
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-104"
+        },
+        {
+          "year": 2025,
+          "statement": "Fraud mitigation in insurance is evolving rapidly, with AI and machine learning at the forefront.",
+          "verdict": null,
+          "about": {
+            "title": "Fraud Mitigation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-587"
         }
       ]
     },
@@ -5012,9 +5508,9 @@
         "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
       },
       "description": [
-        "Autonomous vehicles utilize a suite of sensors (radar, LiDAR, cameras) and sophisticated AI software to navigate without human intervention. Sensor data is fused to create an environmental model, enabling machine learning algorithms to detect objects, predict their behavior, and plan driving maneuvers. Different manufacturers employ varied strategies, with some focusing on vision-based systems and others on multi-sensor approaches combined with detailed mapping for geofenced operations.",
-        "The technology aims to enhance safety by reducing human error and unlock new mobility services like robotaxis and autonomous delivery. Current deployments are primarily in controlled or geofenced areas, such as commercial robotaxi services in specific urban locations and pilot programs for long-haul trucking and operations in confined industrial sites. Regulatory frameworks are gradually adapting to permit testing and limited commercial use, addressing safety and liability concerns.",
-        "Despite progress, widespread adoption faces obstacles. Handling unpredictable edge cases, adverse weather conditions, and complex interactions with other road users remains challenging. Public trust, the cost of sensor and computing hardware, map maintenance, and clear insurance policies are also significant considerations. Broader implementation is expected to occur first in constrained environments before expanding to general passenger transport."
+        "Autonomous vehicles integrate multi-modal sensing—cameras, radar, and often LiDAR—with real-time perception, prediction, and motion-planning software to drive safely in complex traffic environments. Capabilities are categorized from driver-assistance (SAE Level 2) to fully driverless operation within defined areas (Level 4) or everywhere (Level 5).",
+        "Commercial driverless robotaxi services now complete hundreds of thousands of paid weekly trips in several cities, alongside growing deployments in highway freight, mining haulage, last-mile delivery pods, and campus or resort shuttles.",
+        "Broad geographic expansion remains constrained by long-tail traffic edge cases, adverse weather sensing, regulatory fragmentation across jurisdictions, infrastructure mapping, and the capital cost of fleet operations."
       ],
       "history": [
         {
@@ -5263,6 +5759,78 @@
             "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
             "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 1997,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1997-002"
+        },
+        {
+          "year": 1998,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1998-003"
+        },
+        {
+          "year": 1999,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1999-006"
+        },
+        {
+          "year": 2000,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2000-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Personal digital assistants (PDAs) and cell phones are becoming our portal to the world, our transaction devices, our ID and maybe one day our passport.",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2001-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Consumers with PDAs and cell phones are likely to use biometrics in two to three years (Visionics, a face recognition company).",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2001-002"
+        },
+        {
+          "year": 2002,
+          "statement": "Biometrics: peak, plateau in 5-10 years",
+          "verdict": "partial",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2002-006"
         }
       ]
     },
@@ -5676,6 +6244,18 @@
             "url": "https://www.cnnbrasil.com.br/infra/white-martins-lanca-primeira-planta-de-hidrogenio-verde-do-sudeste/",
             "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Hydrogen has always been an intriguing possible replacement for fossil fuels.",
+          "verdict": "miss",
+          "about": {
+            "title": "Green hydrogen",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-006"
         }
       ]
     },
@@ -6505,5 +7085,43 @@
         }
       ]
     }
-  }
+  },
+  "compare_family": "Airports",
+  "compare_peers": [
+    {
+      "slug": "netherlands-schiphol",
+      "name": "Royal Schiphol Group",
+      "country": "Netherlands",
+      "href": "/compare/singapore-changi/netherlands-schiphol",
+      "brief_href": "/compare/singapore-changi/netherlands-schiphol/brief"
+    },
+    {
+      "slug": "germany-frankfurt",
+      "name": "Frankfurt Airport (Fraport AG)",
+      "country": "Germany",
+      "href": "/compare/singapore-changi/germany-frankfurt",
+      "brief_href": "/compare/singapore-changi/germany-frankfurt/brief"
+    },
+    {
+      "slug": "france-paris-cdg",
+      "name": "Paris-Charles de Gaulle Airport (Groupe ADP)",
+      "country": "France",
+      "href": "/compare/singapore-changi/france-paris-cdg",
+      "brief_href": "/compare/singapore-changi/france-paris-cdg/brief"
+    },
+    {
+      "slug": "uae-dubai-airports",
+      "name": "Dubai Airports",
+      "country": "United Arab Emirates",
+      "href": "/compare/singapore-changi/uae-dubai-airports",
+      "brief_href": "/compare/singapore-changi/uae-dubai-airports/brief"
+    },
+    {
+      "slug": "us-atlanta-atl",
+      "name": "Hartsfield-Jackson Atlanta International Airport (ATL)",
+      "country": "United States",
+      "href": "/compare/singapore-changi/us-atlanta-atl",
+      "brief_href": "/compare/singapore-changi/us-atlanta-atl/brief"
+    }
+  ]
 }
