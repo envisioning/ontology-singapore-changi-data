@@ -944,7 +944,198 @@
         "source": "public_pages"
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "off-transfer"
+      },
+      {
+        "to": "hkia",
+        "kind": "competes_with",
+        "from": "off-transfer"
+      },
+      {
+        "to": "regional-hubs",
+        "kind": "competes_with",
+        "from": "off-transfer"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "off-direct"
+      },
+      {
+        "to": "cag",
+        "kind": "offered_by",
+        "from": "off-airlines"
+      },
+      {
+        "to": "dept-operations",
+        "kind": "delivers_with",
+        "from": "off-airlines"
+      },
+      {
+        "to": "cus-sia",
+        "kind": "serves",
+        "from": "off-airlines"
+      },
+      {
+        "to": "cus-airlines",
+        "kind": "serves",
+        "from": "off-airlines"
+      },
+      {
+        "to": "runways",
+        "kind": "uses",
+        "from": "off-airlines"
+      },
+      {
+        "to": "dept-air-hub",
+        "kind": "offered_by",
+        "from": "off-cargo"
+      },
+      {
+        "to": "sats",
+        "kind": "delivers_with",
+        "from": "off-cargo"
+      },
+      {
+        "to": "cus-cargo",
+        "kind": "serves",
+        "from": "off-cargo"
+      },
+      {
+        "to": "dept-commercial",
+        "kind": "offered_by",
+        "from": "off-commercial"
+      },
+      {
+        "to": "jewel",
+        "kind": "uses",
+        "from": "off-commercial"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "off-commercial"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "ch-rail"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "ch-road"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "ch-digital"
+      },
+      {
+        "to": "mof",
+        "kind": "owned_by",
+        "from": "cag"
+      },
+      {
+        "to": "changi-east",
+        "kind": "funds",
+        "from": "mof"
+      },
+      {
+        "to": "changi-east",
+        "kind": "funds",
+        "from": "dept-finance"
+      },
+      {
+        "to": "cag",
+        "kind": "regulates",
+        "from": "caas"
+      },
+      {
+        "to": "power",
+        "kind": "uses",
+        "from": "changi-east"
+      },
+      {
+        "to": "dept-changi-east",
+        "kind": "owned_by",
+        "from": "plan-changi-east"
+      },
+      {
+        "to": "ctx-saf-mandate",
+        "kind": "constrained_by",
+        "from": "plan-saf"
+      },
+      {
+        "to": "ica",
+        "kind": "delivers_with",
+        "from": "cap-biometrics"
+      },
+      {
+        "to": "sats",
+        "kind": "delivers_with",
+        "from": "cap-automation"
+      },
+      {
+        "to": "baggage",
+        "kind": "uses",
+        "from": "cap-automation"
+      },
+      {
+        "to": "pro-saf-levy",
+        "kind": "made_with",
+        "from": "cap-clean"
+      },
+      {
+        "to": "off-direct",
+        "kind": "affects",
+        "from": "pro-saf-levy"
+      },
+      {
+        "to": "dept-changi-east",
+        "kind": "performed_by",
+        "from": "pro-t5-delivery"
+      },
+      {
+        "to": "changi-east",
+        "kind": "affects",
+        "from": "pro-t5-delivery"
+      },
+      {
+        "to": "runways",
+        "kind": "affects",
+        "from": "pro-t5-delivery"
+      },
+      {
+        "to": "terminals",
+        "kind": "affects",
+        "from": "pro-t5-delivery"
+      },
+      {
+        "to": "pro-saf-levy",
+        "kind": "affects",
+        "from": "ctx-saf-mandate"
+      },
+      {
+        "to": "off-transfer",
+        "kind": "affects",
+        "from": "ctx-regional-competition"
+      },
+      {
+        "to": "cag",
+        "kind": "delivers_with",
+        "from": "sin"
+      },
+      {
+        "to": "cag",
+        "kind": "delivers_with",
+        "from": "xsp"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -1375,6 +1566,7 @@
       "node_id": "off-cargo",
       "as_of": "2025-12-31",
       "source": "https://data.gov.sg/api/action/datastore_search?resource_id=d_ed5a20574d59d59a3131ed3a3b19a4cb&limit=20",
+      "refresh_url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_ed5a20574d59d59a3131ed3a3b19a4cb&limit=20",
       "visibility": "public",
       "note": "Singapore open data, total air cargo tonnage (imports and exports), mail not included."
     },
@@ -1583,6 +1775,7 @@
       "node_id": "runways",
       "as_of": "2025-12-31",
       "source": "https://data.gov.sg/api/action/datastore_search?resource_id=d_ed5a20574d59d59a3131ed3a3b19a4cb&limit=20",
+      "refresh_url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_ed5a20574d59d59a3131ed3a3b19a4cb&limit=20",
       "visibility": "public",
       "note": "Singapore open data, aircraft arrivals and departures."
     },
@@ -1816,6 +2009,7 @@
       "node_id": "sin",
       "as_of": "2025-12-31",
       "source": "https://data.gov.sg/api/action/datastore_search?resource_id=d_ed5a20574d59d59a3131ed3a3b19a4cb&limit=20",
+      "refresh_url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_ed5a20574d59d59a3131ed3a3b19a4cb&limit=20",
       "visibility": "public",
       "note": "Singapore open data, Changi passengers arriving and departing. Passengers in transit are not included."
     }
@@ -3471,7 +3665,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:06:28.085Z",
+  "built_at": "2027-01-01T13:20:31.089Z",
   "implications": [
     {
       "id": "imp-atco-talent-race",
@@ -3939,7 +4133,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:singapore-changi",
-    "checked_at": "2026-12-30T23:06:28.029Z",
+    "checked_at": "2027-01-01T13:20:31.034Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4476,33 +4670,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
+          "level": 3,
+          "reached_on": "1969",
+          "event": "SRI published a film of experiments with Shakey, a mobile robot that carried a TV camera and other sensors and planned its own actions.",
           "confidence": "low",
           "source": {
-            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
-            "title": "Position referencing and consistent world modeling for mobile robots"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991",
-          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
+            "url": "https://en.wikipedia.org/wiki/Shakey_the_robot",
+            "title": "Shakey the robot"
           }
         },
         {
@@ -4901,12 +5075,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -6310,7 +6484,8 @@
         "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
       },
       "description": [
-        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "A full prototype has been shown to work.",
+        "No record yet: Adoption.",
         "Cameras and force sensors tell a humanoid robot what surrounds it and how hard it is gripping. AI models, trained on human demonstrations and in simulation, turn a task or spoken instruction into planned movements. Motors in the torso, arms and legs carry these out, while some designs move on wheels instead.",
         "Such robots are meant for repetitive or dangerous work, such as moving parts and inspection, without rebuilding the workplace around a fixed machine. For two-legged designs the limit is balance: the body must stay upright while it walks and carries loads, especially near people."
       ],
@@ -6401,33 +6576,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
+          "level": 3,
+          "reached_on": "1969",
+          "event": "SRI published a film of experiments with Shakey, a mobile robot that carried a TV camera and other sensors and planned its own actions.",
           "confidence": "low",
           "source": {
-            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
-            "title": "Position referencing and consistent world modeling for mobile robots"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991",
-          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
+            "url": "https://en.wikipedia.org/wiki/Shakey_the_robot",
+            "title": "Shakey the robot"
           }
         },
         {
@@ -6511,6 +6666,78 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1980",
+          "event": "Brazilian chemical engineer Expedito Parente patented his biodiesel and biokerosene inventions, applying plant-derived fuel to aviation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "Biokerosene from Expedito Parente's work was tested on a flight of about 1,000 kilometres in a Brazilian-made aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2008-12-08",
+          "event": "Ahead of Continental's trial flight, Flightglobal reported that laboratory and ground-based jet engine performance tests of the biofuel had been carried out.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/continental-fixes-date-for-biofuel-737-trial-flight/84282.article",
+            "title": "Continental fixes date for biofuel 737 trial flight"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2008-12-30",
+          "event": "Air New Zealand flew a Boeing 747-400 for two hours with one engine running on a 50-50 blend of jatropha-based fuel and standard jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/air-new-zealand-touts-positive-results-in-biofuel-testing/86677.article",
+            "title": null
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2011-06-29",
+          "event": "KLM carried 171 paying-route passengers from Amsterdam to Paris on a Boeing 737-800 fuelled partly with biokerosene.",
+          "confidence": "high",
+          "source": {
+            "url": "https://flightglobal.com/klm-operates-first-scheduled-biofuel-flight-from-amsterdam/100972.article",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011-07-01",
+          "event": "ASTM approved a revision of its D7566 jet fuel standard that allows up to 50% fuel made from hydroprocessed plant oils and animal fats (HEFA) in commercial jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://eponline.com/articles/2011/07/05/aviation-fuels-can-now-include-bioderived-constituents.aspx",
+            "title": "Aviation Fuels Can Now Include Bioderived Constituents"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10-22",
+          "event": "EASA's first ReFuelEU report showed that 25 fuel suppliers provided sustainable aviation fuel to 33 EU airports in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-report-sustainable-aviation-fuel-scale-progress",
+            "title": null
+          }
+        }
       ]
     },
     "tech:desiccant-solid-state-low-energy-air-conditioning-5c8bee8f-36f8-4a1c-8511-2ecf1b824ef2": {
